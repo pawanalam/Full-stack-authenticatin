@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All CRUD operations</title>
+    <link rel="stylesheet" href="../static/mongo.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>🗄️ Registered Users</h1>
+        <p class="para">All registered user records</p>
+    </div>
+
+    <div class="user-container" id="userList">
+        <p class="empty"></p>
+    </div>
+
+    <!-- upadte -------------------------------------------- -->
+
+    <div class="update-box" id="updateForm">
+
+        <h2>✏️ Update User Details</h2>
+
+        <form id="editForm">
+
+            <input type="email" id="updateEmail" placeholder="Enter new email" required>
+
+            <input type="password" id="updatePassword" placeholder="Enter new password" required>
+
+            <button type="submit">Save Changes</button>
+
+            <button type="button" id="cancelUpdate">
+                Cancel
+            </button>
+
+        </form>
+
+    </div>
+    <script src="../Javascript/mongo.js"></script>
+
+</body>
+
+</html>
